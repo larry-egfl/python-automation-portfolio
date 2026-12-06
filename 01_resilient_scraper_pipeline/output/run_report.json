@@ -1,0 +1,128 @@
+{
+  "pipeline": "Resilient Concurrent Web Scraper & Anti-Bot Diagnostic Engine",
+  "target_domain": "books.toscrape.com",
+  "run_utc": "2026-12-06T02:45:10.801447+00:00",
+  "pages_requested": 5,
+  "pages_succeeded": 5,
+  "success_rate_pct": 100.0,
+  "workers": 5,
+  "total_duration_sec": 0.68,
+  "avg_page_latency_ms": 647.7,
+  "records_extracted": 100,
+  "records_clean_deduped": 100,
+  "schema_errors": 0,
+  "anti_bot_blocks": 0,
+  "price_stats_gbp": {
+    "min": 10.16,
+    "max": 58.11,
+    "avg": 34.56
+  },
+  "page_telemetry": [
+    {
+      "url": "https://books.toscrape.com/",
+      "status": 200,
+      "attempts": 1,
+      "latency_ms": 666.1,
+      "bytes": 51294,
+      "anti_bot_flag": false,
+      "page": 1,
+      "extracted_items": 20
+    },
+    {
+      "url": "https://books.toscrape.com/catalogue/page-2.html",
+      "status": 200,
+      "attempts": 1,
+      "latency_ms": 651.7,
+      "bytes": 50877,
+      "anti_bot_flag": false,
+      "page": 2,
+      "extracted_items": 20
+    },
+    {
+      "url": "https://books.toscrape.com/catalogue/page-3.html",
+      "status": 200,
+      "attempts": 1,
+      "latency_ms": 617.1,
+      "bytes": 51374,
+      "anti_bot_flag": false,
+      "page": 3,
+      "extracted_items": 20
+    },
+    {
+      "url": "https://books.toscrape.com/catalogue/page-4.html",
+      "status": 200,
+      "attempts": 1,
+      "latency_ms": 659.0,
+      "bytes": 52524,
+      "anti_bot_flag": false,
+      "page": 4,
+      "extracted_items": 20
+    },
+    {
+      "url": "https://books.toscrape.com/catalogue/page-5.html",
+      "status": 200,
+      "attempts": 1,
+      "latency_ms": 644.4,
+      "bytes": 51829,
+      "anti_bot_flag": false,
+      "page": 5,
+      "extracted_items": 20
+    }
+  ],
+  "sample_rows": [
+    {
+      "record_id": "8496bf8dba16",
+      "title": "A Light in the Attic",
+      "price_gbp": 51.77,
+      "rating": 3,
+      "in_stock": true,
+      "product_url": "https://books.toscrape.com/catalogue/a-light-in-the-attic_1000/index.html",
+      "source_page": 1
+    },
+    {
+      "record_id": "e170824c238f",
+      "title": "It's Only the Himalayas",
+      "price_gbp": 45.17,
+      "rating": 2,
+      "in_stock": true,
+      "product_url": "https://books.toscrape.com/catalogue/its-only-the-himalayas_981/index.html",
+      "source_page": 1
+    },
+    {
+      "record_id": "3b50c364d3f2",
+      "title": "Libertarianism for Beginners",
+      "price_gbp": 51.33,
+      "rating": 2,
+      "in_stock": true,
+      "product_url": "https://books.toscrape.com/catalogue/libertarianism-for-beginners_982/index.html",
+      "source_page": 1
+    },
+    {
+      "record_id": "ef1bc1a9943f",
+      "title": "Mesaerion: The Best Science Fiction Stories 1800-1849",
+      "price_gbp": 37.59,
+      "rating": 1,
+      "in_stock": true,
+      "product_url": "https://books.toscrape.com/catalogue/mesaerion-the-best-science-fiction-stories-1800-1849_983/index.html",
+      "source_page": 1
+    },
+    {
+      "record_id": "c2c0d0daffce",
+      "title": "Olio",
+      "price_gbp": 23.88,
+      "rating": 1,
+      "in_stock": true,
+      "product_url": "https://books.toscrape.com/catalogue/olio_984/index.html",
+      "source_page": 1
+    },
+    {
+      "record_id": "8957cd33f34b",
+      "title": "Our Band Could Be Your Life: Scenes from the American Indie Underground, 1981-1991",
+      "price_gbp": 57.25,
+      "rating": 3,
+      "in_stock": true,
+      "product_url": "https://books.toscrape.com/catalogue/our-band-could-be-your-life-scenes-from-the-american-indie-underground-1981-1991_985/index.html",
+      "source_page": 1
+    }
+  ]
+}

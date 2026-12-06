@@ -1,0 +1,101 @@
+record_id,title,price_gbp,rating,in_stock,product_url,source_page
+8496bf8dba16,A Light in the Attic,51.77,3,True,https://books.toscrape.com/catalogue/a-light-in-the-attic_1000/index.html,1
+e170824c238f,It's Only the Himalayas,45.17,2,True,https://books.toscrape.com/catalogue/its-only-the-himalayas_981/index.html,1
+3b50c364d3f2,Libertarianism for Beginners,51.33,2,True,https://books.toscrape.com/catalogue/libertarianism-for-beginners_982/index.html,1
+ef1bc1a9943f,Mesaerion: The Best Science Fiction Stories 1800-1849,37.59,1,True,https://books.toscrape.com/catalogue/mesaerion-the-best-science-fiction-stories-1800-1849_983/index.html,1
+c2c0d0daffce,Olio,23.88,1,True,https://books.toscrape.com/catalogue/olio_984/index.html,1
+8957cd33f34b,"Our Band Could Be Your Life: Scenes from the American Indie Underground, 1981-1991",57.25,3,True,https://books.toscrape.com/catalogue/our-band-could-be-your-life-scenes-from-the-american-indie-underground-1981-1991_985/index.html,1
+69937c20bec9,Rip it Up and Start Again,35.02,5,True,https://books.toscrape.com/catalogue/rip-it-up-and-start-again_986/index.html,1
+11d15c9a1da0,Sapiens: A Brief History of Humankind,54.23,5,True,https://books.toscrape.com/catalogue/sapiens-a-brief-history-of-humankind_996/index.html,1
+f0022e7e3255,Scott Pilgrim's Precious Little Life (Scott Pilgrim #1),52.29,5,True,https://books.toscrape.com/catalogue/scott-pilgrims-precious-little-life-scott-pilgrim-1_987/index.html,1
+540106a8959d,Set Me Free,17.46,5,True,https://books.toscrape.com/catalogue/set-me-free_988/index.html,1
+4dc25d878ae8,Shakespeare's Sonnets,20.66,4,True,https://books.toscrape.com/catalogue/shakespeares-sonnets_989/index.html,1
+e4d2875a79de,Sharp Objects,47.82,4,True,https://books.toscrape.com/catalogue/sharp-objects_997/index.html,1
+098db6c284fd,Soumission,50.1,1,True,https://books.toscrape.com/catalogue/soumission_998/index.html,1
+80c974e13d9f,"Starving Hearts (Triangular Trade Trilogy, #1)",13.99,2,True,https://books.toscrape.com/catalogue/starving-hearts-triangular-trade-trilogy-1_990/index.html,1
+292f5353853f,The Black Maria,52.15,1,True,https://books.toscrape.com/catalogue/the-black-maria_991/index.html,1
+391b72647ba9,The Boys in the Boat: Nine Americans and Their Epic Quest for Gold at the 1936 Berlin Olympics,22.6,4,True,https://books.toscrape.com/catalogue/the-boys-in-the-boat-nine-americans-and-their-epic-quest-for-gold-at-the-1936-berlin-olympics_992/index.html,1
+b25e18865d7a,"The Coming Woman: A Novel Based on the Life of the Infamous Feminist, Victoria Woodhull",17.93,3,True,https://books.toscrape.com/catalogue/the-coming-woman-a-novel-based-on-the-life-of-the-infamous-feminist-victoria-woodhull_993/index.html,1
+a409c6600a9f,The Dirty Little Secrets of Getting Your Dream Job,33.34,4,True,https://books.toscrape.com/catalogue/the-dirty-little-secrets-of-getting-your-dream-job_994/index.html,1
+aac020c8433b,The Requiem Red,22.65,1,True,https://books.toscrape.com/catalogue/the-requiem-red_995/index.html,1
+9ce5c6cb2780,Tipping the Velvet,53.74,1,True,https://books.toscrape.com/catalogue/tipping-the-velvet_999/index.html,1
+8ab7036ee757,Aladdin and His Wonderful Lamp,53.13,3,True,https://books.toscrape.com/catalogue/aladdin-and-his-wonderful-lamp_973/index.html,2
+cee40da92614,America's Cradle of Quarterbacks: Western Pennsylvania's Football Factory from Johnny Unitas to Joe Montana,22.5,3,True,https://books.toscrape.com/catalogue/americas-cradle-of-quarterbacks-western-pennsylvanias-football-factory-from-johnny-unitas-to-joe-montana_974/index.html,2
+55aae2a0ae21,Behind Closed Doors,52.22,4,True,https://books.toscrape.com/catalogue/behind-closed-doors_962/index.html,2
+345d7e362748,Birdsong: A Story in Pictures,54.64,3,True,https://books.toscrape.com/catalogue/birdsong-a-story-in-pictures_975/index.html,2
+d794ce0441e9,Black Dust,34.53,5,True,https://books.toscrape.com/catalogue/black-dust_976/index.html,2
+a7dc180c2ac9,Chase Me (Paris Nights #2),25.27,5,True,https://books.toscrape.com/catalogue/chase-me-paris-nights-2_977/index.html,2
+8313803c51b4,"Foolproof Preserving: A Guide to Small Batch Jams, Jellies, Pickles, Condiments, and More: A Foolproof Guide to Making Small Batch Jams, Jellies, Pickles, Condiments, and More",30.52,3,True,https://books.toscrape.com/catalogue/foolproof-preserving-a-guide-to-small-batch-jams-jellies-pickles-condiments-and-more-a-foolproof-guide-to-making-small-batch-jams-jellies-pickles-condiments-and-more_978/index.html,2
+e3c3e9c82f23,How Music Works,37.32,2,True,https://books.toscrape.com/catalogue/how-music-works_979/index.html,2
+b8d6b4a9b3a4,In Her Wake,12.84,1,True,https://books.toscrape.com/catalogue/in-her-wake_980/index.html,2
+3e469418a8f4,"In a Dark, Dark Wood",19.63,1,True,https://books.toscrape.com/catalogue/in-a-dark-dark-wood_963/index.html,2
+a9a060cd8604,Maude (1883-1993):She Grew Up with the country,18.02,2,True,https://books.toscrape.com/catalogue/maude-1883-1993she-grew-up-with-the-country_964/index.html,2
+956ab5c3fbb5,Penny Maybe,33.29,3,True,https://books.toscrape.com/catalogue/penny-maybe_965/index.html,2
+e357c11b85d9,Sophie's World,15.94,5,True,https://books.toscrape.com/catalogue/sophies-world_966/index.html,2
+3c62a932c695,The Bear and the Piano,36.89,1,True,https://books.toscrape.com/catalogue/the-bear-and-the-piano_967/index.html,2
+8a80969ec920,The Elephant Tree,23.82,5,True,https://books.toscrape.com/catalogue/the-elephant-tree_968/index.html,2
+bf05f3e3d807,The Five Love Languages: How to Express Heartfelt Commitment to Your Mate,31.05,3,True,https://books.toscrape.com/catalogue/the-five-love-languages-how-to-express-heartfelt-commitment-to-your-mate_969/index.html,2
+11759c402ed1,The Four Agreements: A Practical Guide to Personal Freedom,17.66,5,True,https://books.toscrape.com/catalogue/the-four-agreements-a-practical-guide-to-personal-freedom_970/index.html,2
+7f83a3a556b9,Wall and Piece,44.18,4,True,https://books.toscrape.com/catalogue/wall-and-piece_971/index.html,2
+b258f4684652,Worlds Elsewhere: Journeys Around Shakespeareâs Globe,40.3,5,True,https://books.toscrape.com/catalogue/worlds-elsewhere-journeys-around-shakespeares-globe_972/index.html,2
+97b7319c610e,You can't bury them all: Poems,33.63,2,True,https://books.toscrape.com/catalogue/you-cant-bury-them-all-poems_961/index.html,2
+f45a322c1a78,#HigherSelfie: Wake Up Your Life. Free Your Soul. Find Your Tribe.,23.11,5,True,https://books.toscrape.com/catalogue/higherselfie-wake-up-your-life-free-your-soul-find-your-tribe_957/index.html,3
+489241eda7ef,Private Paris (Private #10),47.61,5,True,https://books.toscrape.com/catalogue/private-paris-private-10_958/index.html,3
+a0e248164def,Reasons to Stay Alive,26.41,2,True,https://books.toscrape.com/catalogue/reasons-to-stay-alive_959/index.html,3
+e7c67e70aace,Slow States of Collapse: Poems,57.31,3,True,https://books.toscrape.com/catalogue/slow-states-of-collapse-poems_960/index.html,3
+af32609986f8,The Natural History of Us (The Fine Art of Pretending #2),45.22,3,True,https://books.toscrape.com/catalogue/the-natural-history-of-us-the-fine-art-of-pretending-2_941/index.html,3
+cb84a263fde4,The Past Never Ends,56.5,4,True,https://books.toscrape.com/catalogue/the-past-never-ends_942/index.html,3
+62fb7a2173c0,"The Pioneer Woman Cooks: Dinnertime: Comfort Classics, Freezer Food, 16-Minute Meals, and Other Delicious Ways to Solve Supper!",56.41,1,True,https://books.toscrape.com/catalogue/the-pioneer-woman-cooks-dinnertime-comfort-classics-freezer-food-16-minute-meals-and-other-delicious-ways-to-solve-supper_943/index.html,3
+df2ddbfb522e,The Secret of Dreadwillow Carse,56.13,1,True,https://books.toscrape.com/catalogue/the-secret-of-dreadwillow-carse_944/index.html,3
+25dd72e46259,The Torch Is Passed: A Harding Family Story,19.09,1,True,https://books.toscrape.com/catalogue/the-torch-is-passed-a-harding-family-story_945/index.html,3
+fd700b738e80,Thirst,17.27,5,True,https://books.toscrape.com/catalogue/thirst_946/index.html,3
+13bbccbb2b88,This One Summer,19.49,4,True,https://books.toscrape.com/catalogue/this-one-summer_947/index.html,3
+d3b2cee7f9ca,Throwing Rocks at the Google Bus: How Growth Became the Enemy of Prosperity,31.12,3,True,https://books.toscrape.com/catalogue/throwing-rocks-at-the-google-bus-how-growth-became-the-enemy-of-prosperity_948/index.html,3
+faae5a7a316f,Tsubasa: WoRLD CHRoNiCLE 2 (Tsubasa WoRLD CHRoNiCLE #2),16.28,1,True,https://books.toscrape.com/catalogue/tsubasa-world-chronicle-2-tsubasa-world-chronicle-2_949/index.html,3
+cd139092c016,"Unbound: How Eight Technologies Made Us Human, Transformed Society, and Brought Our World to the Brink",25.52,1,True,https://books.toscrape.com/catalogue/unbound-how-eight-technologies-made-us-human-transformed-society-and-brought-our-world-to-the-brink_950/index.html,3
+8aa94bc991cb,Unicorn Tracks,18.78,3,True,https://books.toscrape.com/catalogue/unicorn-tracks_951/index.html,3
+e9c2e6b5e596,"Unseen City: The Majesty of Pigeons, the Discreet Charm of Snails & Other Wonders of the Urban Wilderness",44.18,4,True,https://books.toscrape.com/catalogue/unseen-city-the-majesty-of-pigeons-the-discreet-charm-of-snails-other-wonders-of-the-urban-wilderness_952/index.html,3
+3b310d6c731a,Untitled Collection: Sabbath Poems 2014,14.27,4,True,https://books.toscrape.com/catalogue/untitled-collection-sabbath-poems-2014_953/index.html,3
+c3339e3b3019,"We Love You, Charlie Freeman",50.27,5,True,https://books.toscrape.com/catalogue/we-love-you-charlie-freeman_954/index.html,3
+e55495beb87b,When We Collided,31.77,1,True,https://books.toscrape.com/catalogue/when-we-collided_955/index.html,3
+fdc6466ba9b8,Without Borders (Wanderlove #1),45.07,2,True,https://books.toscrape.com/catalogue/without-borders-wanderlove-1_956/index.html,3
+76bf5572f621,"Rat Queens, Vol. 3: Demons (Rat Queens (Collected Editions) #11-15)",50.4,3,True,https://books.toscrape.com/catalogue/rat-queens-vol-3-demons-rat-queens-collected-editions-11-15_921/index.html,4
+913a30f08f5c,Reskilling America: Learning to Labor in the Twenty-First Century,19.83,2,True,https://books.toscrape.com/catalogue/reskilling-america-learning-to-labor-in-the-twenty-first-century_922/index.html,4
+2392f0a746b8,"Saga, Volume 5 (Saga (Collected Editions) #5)",51.04,2,True,https://books.toscrape.com/catalogue/saga-volume-5-saga-collected-editions-5_923/index.html,4
+b54aabe2487d,"Saga, Volume 6 (Saga (Collected Editions) #6)",25.02,3,True,https://books.toscrape.com/catalogue/saga-volume-6-saga-collected-editions-6_924/index.html,4
+679cc0b9a196,Security,39.25,2,True,https://books.toscrape.com/catalogue/security_925/index.html,4
+f9ec951f1b8e,Soul Reader,39.58,2,True,https://books.toscrape.com/catalogue/soul-reader_926/index.html,4
+05092867dd11,Spark Joy: An Illustrated Master Class on the Art of Organizing and Tidying Up,41.83,4,True,https://books.toscrape.com/catalogue/spark-joy-an-illustrated-master-class-on-the-art-of-organizing-and-tidying-up_927/index.html,4
+0fd571498e99,The Activist's Tao Te Ching: Ancient Advice for a Modern Revolution,32.24,5,True,https://books.toscrape.com/catalogue/the-activists-tao-te-ching-ancient-advice-for-a-modern-revolution_928/index.html,4
+e43aea4d1008,The Age of Genius: The Seventeenth Century and the Birth of the Modern Mind,19.73,1,True,https://books.toscrape.com/catalogue/the-age-of-genius-the-seventeenth-century-and-the-birth-of-the-modern-mind_929/index.html,4
+2362142a966e,The Art Forger,40.76,3,True,https://books.toscrape.com/catalogue/the-art-forger_930/index.html,4
+56468c55811f,"The Bulletproof Diet: Lose up to a Pound a Day, Reclaim Energy and Focus, Upgrade Your Life",49.05,3,True,https://books.toscrape.com/catalogue/the-bulletproof-diet-lose-up-to-a-pound-a-day-reclaim-energy-and-focus-upgrade-your-life_931/index.html,4
+32f828e24888,The Death of Humanity: and the Case for Life,58.11,4,True,https://books.toscrape.com/catalogue/the-death-of-humanity-and-the-case-for-life_932/index.html,4
+e85308b3262f,The Electric Pencil: Drawings from Inside State Hospital No. 3,56.06,1,True,https://books.toscrape.com/catalogue/the-electric-pencil-drawings-from-inside-state-hospital-no-3_933/index.html,4
+6fbc3bde60ce,The Gutsy Girl: Escapades for Your Life of Epic Adventure,37.13,1,True,https://books.toscrape.com/catalogue/the-gutsy-girl-escapades-for-your-life-of-epic-adventure_934/index.html,4
+df6d59821639,"The Inefficiency Assassin: Time Management Tactics for Working Smarter, Not Longer",20.59,5,True,https://books.toscrape.com/catalogue/the-inefficiency-assassin-time-management-tactics-for-working-smarter-not-longer_935/index.html,4
+adc866ddcaa2,The Life-Changing Magic of Tidying Up: The Japanese Art of Decluttering and Organizing,16.77,3,True,https://books.toscrape.com/catalogue/the-life-changing-magic-of-tidying-up-the-japanese-art-of-decluttering-and-organizing_936/index.html,4
+e4bb7cef20db,"The Mindfulness and Acceptance Workbook for Anxiety: A Guide to Breaking Free from Anxiety, Phobias, and Worry Using Acceptance and Commitment Therapy",23.89,4,True,https://books.toscrape.com/catalogue/the-mindfulness-and-acceptance-workbook-for-anxiety-a-guide-to-breaking-free-from-anxiety-phobias-and-worry-using-acceptance-and-commitment-therapy_937/index.html,4
+6b5fc1116e00,The Most Perfect Thing: Inside (and Outside) a Bird's Egg,42.96,4,True,https://books.toscrape.com/catalogue/the-most-perfect-thing-inside-and-outside-a-birds-egg_938/index.html,4
+b3609ade16e8,The Murder That Never Was (Forensic Instincts #5),54.11,3,True,https://books.toscrape.com/catalogue/the-murder-that-never-was-forensic-instincts-5_939/index.html,4
+de2113234704,The Nameless City (The Nameless City #1),38.16,4,True,https://books.toscrape.com/catalogue/the-nameless-city-the-nameless-city-1_940/index.html,4
+0ddaff79f39c,In the Country We Love: My Family Divided,22.0,4,True,https://books.toscrape.com/catalogue/in-the-country-we-love-my-family-divided_901/index.html,5
+7f00647daba9,Join,35.67,5,True,https://books.toscrape.com/catalogue/join_902/index.html,5
+a0bf0a47b170,Judo: Seven Steps to Black Belt (an Introductory Guide for Beginners),53.9,2,True,https://books.toscrape.com/catalogue/judo-seven-steps-to-black-belt-an-introductory-guide-for-beginners_903/index.html,5
+1e1ff1423a48,"Layered: Baking, Building, and Styling Spectacular Cakes",40.11,1,True,https://books.toscrape.com/catalogue/layered-baking-building-and-styling-spectacular-cakes_904/index.html,5
+4f5dc784ba66,Lumberjanes Vol. 3: A Terrible Plan (Lumberjanes #9-12),19.92,2,True,https://books.toscrape.com/catalogue/lumberjanes-vol-3-a-terrible-plan-lumberjanes-9-12_905/index.html,5
+3d941c7b7c79,"Lumberjanes, Vol. 1: Beware the Kitten Holy (Lumberjanes #1-4)",45.61,3,True,https://books.toscrape.com/catalogue/lumberjanes-vol-1-beware-the-kitten-holy-lumberjanes-1-4_906/index.html,5
+881ee026b821,"Lumberjanes, Vol. 2: Friendship to the Max (Lumberjanes #5-8)",46.91,2,True,https://books.toscrape.com/catalogue/lumberjanes-vol-2-friendship-to-the-max-lumberjanes-5-8_907/index.html,5
+ab4e8179002a,"Mama Tried: Traditional Italian Cooking for the Screwed, Crude, Vegan, and Tattooed",14.02,4,True,https://books.toscrape.com/catalogue/mama-tried-traditional-italian-cooking-for-the-screwed-crude-vegan-and-tattooed_908/index.html,5
+85dd40d3ef75,Masks and Shadows,56.4,2,True,https://books.toscrape.com/catalogue/masks-and-shadows_909/index.html,5
+04f7f9a9eddd,My Paris Kitchen: Recipes and Stories,33.37,2,True,https://books.toscrape.com/catalogue/my-paris-kitchen-recipes-and-stories_910/index.html,5
+d26f91adf609,Obsidian (Lux #1),14.86,2,True,https://books.toscrape.com/catalogue/obsidian-lux-1_911/index.html,5
+d3c60909730a,On a Midnight Clear,14.07,3,True,https://books.toscrape.com/catalogue/on-a-midnight-clear_912/index.html,5
+6b6a1d90ec06,Online Marketing for Busy Authors: A Step-By-Step Guide,46.35,1,True,https://books.toscrape.com/catalogue/online-marketing-for-busy-authors-a-step-by-step-guide_913/index.html,5
+8f1603a23e6d,"Outcast, Vol. 1: A Darkness Surrounds Him (Outcast #1)",15.44,4,True,https://books.toscrape.com/catalogue/outcast-vol-1-a-darkness-surrounds-him-outcast-1_915/index.html,5
+af17a398936b,Patience,10.16,3,True,https://books.toscrape.com/catalogue/patience_916/index.html,5
+4fde5a094808,"Political Suicide: Missteps, Peccadilloes, Bad Calls, Backroom Hijinx, Sordid Pasts, Rotten Breaks, and Just Plain Dumb Mistakes in the Annals of American Politics",36.28,2,True,https://books.toscrape.com/catalogue/political-suicide-missteps-peccadilloes-bad-calls-backroom-hijinx-sordid-pasts-rotten-breaks-and-just-plain-dumb-mistakes-in-the-annals-of-american-politics_917/index.html,5
+442ae4315811,"Pop Gun War, Volume 1: Gift",18.97,1,True,https://books.toscrape.com/catalogue/pop-gun-war-volume-1-gift_918/index.html,5
+202161dbd128,Princess Between Worlds (Wide-Awake Princess #5),13.34,5,True,https://books.toscrape.com/catalogue/princess-between-worlds-wide-awake-princess-5_919/index.html,5
+df2e043d1360,"Princess Jellyfish 2-in-1 Omnibus, Vol. 01 (Princess Jellyfish 2-in-1 Omnibus #1)",13.61,5,True,https://books.toscrape.com/catalogue/princess-jellyfish-2-in-1-omnibus-vol-01-princess-jellyfish-2-in-1-omnibus-1_920/index.html,5
+9f2574745b00,orange: The Complete Collection 1 (orange: The Complete Collection #1),48.41,1,True,https://books.toscrape.com/catalogue/orange-the-complete-collection-1-orange-the-complete-collection-1_914/index.html,5

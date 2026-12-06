@@ -1,0 +1,544 @@
+{
+  "system": "Multi-Exchange Read-Only Spread, Funding & Rule-Change Risk Monitor",
+  "run_utc": "2026-12-06 02:45:11 UTC",
+  "total_scan_sec": 2.65,
+  "venue_health": [
+    {
+      "exchange": "Hyperliquid",
+      "status": 200,
+      "latency_ms": 679.8,
+      "pairs": 8
+    },
+    {
+      "exchange": "OKX",
+      "status": 200,
+      "latency_ms": 1388.1,
+      "pairs": 8
+    },
+    {
+      "exchange": "Gate.io",
+      "status": 200,
+      "latency_ms": 2629.7,
+      "pairs": 8
+    },
+    {
+      "exchange": "Bitget",
+      "status": 200,
+      "latency_ms": 1457.7,
+      "pairs": 8
+    }
+  ],
+  "rows": [
+    {
+      "symbol": "SOL",
+      "venues_count": 4,
+      "min_price": 59.27,
+      "min_venue": "OKX",
+      "max_price": 59.31,
+      "max_venue": "Gate.io",
+      "spread_bps": 6.75,
+      "high_apr_venue": "Hyperliquid",
+      "high_apr_pct": -0.44,
+      "low_apr_venue": "OKX",
+      "low_apr_pct": -19.66,
+      "apr_spread_pct": 19.22,
+      "intervals_h": [
+        1,
+        8
+      ],
+      "risk_flags": [
+        "INTERVAL_MISMATCH(1h/8h)",
+        "APR_GAP_19.22%"
+      ],
+      "quotes": [
+        {
+          "exchange": "Hyperliquid",
+          "symbol": "SOL",
+          "mark_price": 59.275,
+          "funding_rate_pct": -5e-05,
+          "interval_hours": 1,
+          "annualized_apr_pct": -0.44,
+          "delisting_flag": false,
+          "max_funding_pct": null
+        },
+        {
+          "exchange": "OKX",
+          "symbol": "SOL",
+          "mark_price": 59.27,
+          "funding_rate_pct": -0.01795,
+          "interval_hours": 8,
+          "annualized_apr_pct": -19.66,
+          "delisting_flag": false,
+          "max_funding_pct": 0.75
+        },
+        {
+          "exchange": "Gate.io",
+          "symbol": "SOL",
+          "mark_price": 59.31,
+          "funding_rate_pct": -0.00715,
+          "interval_hours": 8,
+          "annualized_apr_pct": -7.83,
+          "delisting_flag": false,
+          "max_funding_pct": 150.0
+        },
+        {
+          "exchange": "Bitget",
+          "symbol": "SOL",
+          "mark_price": 59.285,
+          "funding_rate_pct": -0.0099,
+          "interval_hours": 8,
+          "annualized_apr_pct": -10.84,
+          "delisting_flag": false,
+          "max_funding_pct": 0.375
+        }
+      ]
+    },
+    {
+      "symbol": "ETH",
+      "venues_count": 4,
+      "min_price": 1364.4,
+      "min_venue": "Bitget",
+      "max_price": 1364.94,
+      "max_venue": "Hyperliquid",
+      "spread_bps": 3.96,
+      "high_apr_venue": "Hyperliquid",
+      "high_apr_pct": 10.95,
+      "low_apr_venue": "Gate.io",
+      "low_apr_pct": -6.9,
+      "apr_spread_pct": 17.85,
+      "intervals_h": [
+        1,
+        8
+      ],
+      "risk_flags": [
+        "INTERVAL_MISMATCH(1h/8h)",
+        "APR_GAP_17.85%"
+      ],
+      "quotes": [
+        {
+          "exchange": "Hyperliquid",
+          "symbol": "ETH",
+          "mark_price": 1364.94,
+          "funding_rate_pct": 0.00125,
+          "interval_hours": 1,
+          "annualized_apr_pct": 10.95,
+          "delisting_flag": false,
+          "max_funding_pct": null
+        },
+        {
+          "exchange": "OKX",
+          "symbol": "ETH",
+          "mark_price": 1364.8,
+          "funding_rate_pct": -0.00536,
+          "interval_hours": 8,
+          "annualized_apr_pct": -5.87,
+          "delisting_flag": false,
+          "max_funding_pct": 0.75
+        },
+        {
+          "exchange": "Gate.io",
+          "symbol": "ETH",
+          "mark_price": 1364.88,
+          "funding_rate_pct": -0.0063,
+          "interval_hours": 8,
+          "annualized_apr_pct": -6.9,
+          "delisting_flag": false,
+          "max_funding_pct": 75.0
+        },
+        {
+          "exchange": "Bitget",
+          "symbol": "ETH",
+          "mark_price": 1364.4,
+          "funding_rate_pct": -0.006,
+          "interval_hours": 8,
+          "annualized_apr_pct": -6.57,
+          "delisting_flag": false,
+          "max_funding_pct": 0.3
+        }
+      ]
+    },
+    {
+      "symbol": "AVAX",
+      "venues_count": 4,
+      "min_price": 5.452,
+      "min_venue": "Bitget",
+      "max_price": 5.455,
+      "max_venue": "OKX",
+      "spread_bps": 5.5,
+      "high_apr_venue": "OKX",
+      "high_apr_pct": -0.43,
+      "low_apr_venue": "Hyperliquid",
+      "low_apr_pct": -15.06,
+      "apr_spread_pct": 14.63,
+      "intervals_h": [
+        1,
+        8
+      ],
+      "risk_flags": [
+        "INTERVAL_MISMATCH(1h/8h)",
+        "APR_GAP_14.63%"
+      ],
+      "quotes": [
+        {
+          "exchange": "Hyperliquid",
+          "symbol": "AVAX",
+          "mark_price": 5.4525,
+          "funding_rate_pct": -0.00172,
+          "interval_hours": 1,
+          "annualized_apr_pct": -15.06,
+          "delisting_flag": false,
+          "max_funding_pct": null
+        },
+        {
+          "exchange": "OKX",
+          "symbol": "AVAX",
+          "mark_price": 5.455,
+          "funding_rate_pct": -0.00039,
+          "interval_hours": 8,
+          "annualized_apr_pct": -0.43,
+          "delisting_flag": false,
+          "max_funding_pct": 1.0
+        },
+        {
+          "exchange": "Gate.io",
+          "symbol": "AVAX",
+          "mark_price": 5.454,
+          "funding_rate_pct": -0.01284,
+          "interval_hours": 8,
+          "annualized_apr_pct": -14.06,
+          "delisting_flag": false,
+          "max_funding_pct": 150.0
+        },
+        {
+          "exchange": "Bitget",
+          "symbol": "AVAX",
+          "mark_price": 5.452,
+          "funding_rate_pct": -0.0085,
+          "interval_hours": 8,
+          "annualized_apr_pct": -9.31,
+          "delisting_flag": false,
+          "max_funding_pct": 1.32
+        }
+      ]
+    },
+    {
+      "symbol": "SUI",
+      "venues_count": 4,
+      "min_price": 0.56648,
+      "min_venue": "Hyperliquid",
+      "max_price": 0.5667,
+      "max_venue": "Gate.io",
+      "spread_bps": 3.88,
+      "high_apr_venue": "Gate.io",
+      "high_apr_pct": 2.34,
+      "low_apr_venue": "Hyperliquid",
+      "low_apr_pct": -10.38,
+      "apr_spread_pct": 12.72,
+      "intervals_h": [
+        1,
+        8
+      ],
+      "risk_flags": [
+        "INTERVAL_MISMATCH(1h/8h)",
+        "APR_GAP_12.72%"
+      ],
+      "quotes": [
+        {
+          "exchange": "Hyperliquid",
+          "symbol": "SUI",
+          "mark_price": 0.56648,
+          "funding_rate_pct": -0.00119,
+          "interval_hours": 1,
+          "annualized_apr_pct": -10.38,
+          "delisting_flag": false,
+          "max_funding_pct": null
+        },
+        {
+          "exchange": "OKX",
+          "symbol": "SUI",
+          "mark_price": 0.5665,
+          "funding_rate_pct": -0.00514,
+          "interval_hours": 8,
+          "annualized_apr_pct": -5.63,
+          "delisting_flag": false,
+          "max_funding_pct": 1.0
+        },
+        {
+          "exchange": "Gate.io",
+          "symbol": "SUI",
+          "mark_price": 0.5667,
+          "funding_rate_pct": 0.00214,
+          "interval_hours": 8,
+          "annualized_apr_pct": 2.34,
+          "delisting_flag": false,
+          "max_funding_pct": 75.0
+        },
+        {
+          "exchange": "Bitget",
+          "symbol": "SUI",
+          "mark_price": 0.5665,
+          "funding_rate_pct": -0.0045,
+          "interval_hours": 8,
+          "annualized_apr_pct": -4.93,
+          "delisting_flag": false,
+          "max_funding_pct": 1.32
+        }
+      ]
+    },
+    {
+      "symbol": "LINK",
+      "venues_count": 4,
+      "min_price": 7.3888,
+      "min_venue": "Hyperliquid",
+      "max_price": 7.392,
+      "max_venue": "Bitget",
+      "spread_bps": 4.33,
+      "high_apr_venue": "Bitget",
+      "high_apr_pct": 4.82,
+      "low_apr_venue": "Gate.io",
+      "low_apr_pct": -5.43,
+      "apr_spread_pct": 10.25,
+      "intervals_h": [
+        1,
+        8
+      ],
+      "risk_flags": [
+        "INTERVAL_MISMATCH(1h/8h)",
+        "APR_GAP_10.25%"
+      ],
+      "quotes": [
+        {
+          "exchange": "Hyperliquid",
+          "symbol": "LINK",
+          "mark_price": 7.3888,
+          "funding_rate_pct": -0.00057,
+          "interval_hours": 1,
+          "annualized_apr_pct": -4.98,
+          "delisting_flag": false,
+          "max_funding_pct": null
+        },
+        {
+          "exchange": "OKX",
+          "symbol": "LINK",
+          "mark_price": 7.389,
+          "funding_rate_pct": 0.00245,
+          "interval_hours": 8,
+          "annualized_apr_pct": 2.68,
+          "delisting_flag": false,
+          "max_funding_pct": 0.75
+        },
+        {
+          "exchange": "Gate.io",
+          "symbol": "LINK",
+          "mark_price": 7.391,
+          "funding_rate_pct": -0.00496,
+          "interval_hours": 8,
+          "annualized_apr_pct": -5.43,
+          "delisting_flag": false,
+          "max_funding_pct": 75.0
+        },
+        {
+          "exchange": "Bitget",
+          "symbol": "LINK",
+          "mark_price": 7.392,
+          "funding_rate_pct": 0.0044,
+          "interval_hours": 8,
+          "annualized_apr_pct": 4.82,
+          "delisting_flag": false,
+          "max_funding_pct": 1.34
+        }
+      ]
+    },
+    {
+      "symbol": "DOGE",
+      "venues_count": 4,
+      "min_price": 0.04505,
+      "min_venue": "OKX",
+      "max_price": 0.04506,
+      "max_venue": "Gate.io",
+      "spread_bps": 2.22,
+      "high_apr_venue": "Bitget",
+      "high_apr_pct": 1.42,
+      "low_apr_venue": "Hyperliquid",
+      "low_apr_pct": -7.01,
+      "apr_spread_pct": 8.43,
+      "intervals_h": [
+        1,
+        8
+      ],
+      "risk_flags": [
+        "INTERVAL_MISMATCH(1h/8h)"
+      ],
+      "quotes": [
+        {
+          "exchange": "Hyperliquid",
+          "symbol": "DOGE",
+          "mark_price": 0.045051,
+          "funding_rate_pct": -0.0008,
+          "interval_hours": 1,
+          "annualized_apr_pct": -7.01,
+          "delisting_flag": false,
+          "max_funding_pct": null
+        },
+        {
+          "exchange": "OKX",
+          "symbol": "DOGE",
+          "mark_price": 0.04505,
+          "funding_rate_pct": -0.00269,
+          "interval_hours": 8,
+          "annualized_apr_pct": -2.95,
+          "delisting_flag": false,
+          "max_funding_pct": 0.75
+        },
+        {
+          "exchange": "Gate.io",
+          "symbol": "DOGE",
+          "mark_price": 0.04506,
+          "funding_rate_pct": -0.00062,
+          "interval_hours": 8,
+          "annualized_apr_pct": -0.68,
+          "delisting_flag": false,
+          "max_funding_pct": 150.0
+        },
+        {
+          "exchange": "Bitget",
+          "symbol": "DOGE",
+          "mark_price": 0.04505,
+          "funding_rate_pct": 0.0013,
+          "interval_hours": 8,
+          "annualized_apr_pct": 1.42,
+          "delisting_flag": false,
+          "max_funding_pct": 0.495
+        }
+      ]
+    },
+    {
+      "symbol": "BTC",
+      "venues_count": 4,
+      "min_price": 43709.4,
+      "min_venue": "OKX",
+      "max_price": 43734.0,
+      "max_venue": "Hyperliquid",
+      "spread_bps": 5.63,
+      "high_apr_venue": "Hyperliquid",
+      "high_apr_pct": 10.95,
+      "low_apr_venue": "OKX",
+      "low_apr_pct": 3.04,
+      "apr_spread_pct": 7.91,
+      "intervals_h": [
+        1,
+        8
+      ],
+      "risk_flags": [
+        "INTERVAL_MISMATCH(1h/8h)"
+      ],
+      "quotes": [
+        {
+          "exchange": "Hyperliquid",
+          "symbol": "BTC",
+          "mark_price": 43734.0,
+          "funding_rate_pct": 0.00125,
+          "interval_hours": 1,
+          "annualized_apr_pct": 10.95,
+          "delisting_flag": false,
+          "max_funding_pct": null
+        },
+        {
+          "exchange": "OKX",
+          "symbol": "BTC",
+          "mark_price": 43709.4,
+          "funding_rate_pct": 0.00278,
+          "interval_hours": 8,
+          "annualized_apr_pct": 3.04,
+          "delisting_flag": false,
+          "max_funding_pct": 0.375
+        },
+        {
+          "exchange": "Gate.io",
+          "symbol": "BTC",
+          "mark_price": 43711.09,
+          "funding_rate_pct": 0.01,
+          "interval_hours": 8,
+          "annualized_apr_pct": 10.95,
+          "delisting_flag": false,
+          "max_funding_pct": 75.0
+        },
+        {
+          "exchange": "Bitget",
+          "symbol": "BTC",
+          "mark_price": 43711.0,
+          "funding_rate_pct": 0.004,
+          "interval_hours": 8,
+          "annualized_apr_pct": 4.38,
+          "delisting_flag": false,
+          "max_funding_pct": 0.3
+        }
+      ]
+    },
+    {
+      "symbol": "XRP",
+      "venues_count": 4,
+      "min_price": 0.7424,
+      "min_venue": "OKX",
+      "max_price": 0.7426,
+      "max_venue": "Gate.io",
+      "spread_bps": 2.69,
+      "high_apr_venue": "Hyperliquid",
+      "high_apr_pct": 4.04,
+      "low_apr_venue": "OKX",
+      "low_apr_pct": 0.82,
+      "apr_spread_pct": 3.22,
+      "intervals_h": [
+        1,
+        8
+      ],
+      "risk_flags": [
+        "INTERVAL_MISMATCH(1h/8h)"
+      ],
+      "quotes": [
+        {
+          "exchange": "Hyperliquid",
+          "symbol": "XRP",
+          "mark_price": 0.74258,
+          "funding_rate_pct": 0.00046,
+          "interval_hours": 1,
+          "annualized_apr_pct": 4.04,
+          "delisting_flag": false,
+          "max_funding_pct": null
+        },
+        {
+          "exchange": "OKX",
+          "symbol": "XRP",
+          "mark_price": 0.7424,
+          "funding_rate_pct": 0.00075,
+          "interval_hours": 8,
+          "annualized_apr_pct": 0.82,
+          "delisting_flag": false,
+          "max_funding_pct": 0.75
+        },
+        {
+          "exchange": "Gate.io",
+          "symbol": "XRP",
+          "mark_price": 0.7426,
+          "funding_rate_pct": 0.00192,
+          "interval_hours": 8,
+          "annualized_apr_pct": 2.1,
+          "delisting_flag": false,
+          "max_funding_pct": 75.0
+        },
+        {
+          "exchange": "Bitget",
+          "symbol": "XRP",
+          "mark_price": 0.7425,
+          "funding_rate_pct": 0.0012,
+          "interval_hours": 8,
+          "annualized_apr_pct": 1.31,
+          "delisting_flag": false,
+          "max_funding_pct": 0.3
+        }
+      ]
+    }
+  ],
+  "alerts_triggered": 6,
+  "telegram_alert_preview": "[RISK & SPREAD MONITOR] 2026-12-06 02:45:11 UTC\nMode: Read-Only Public APIs (0 Keys / Non-Custodial)\nVenues Online: 4/4 | Scan Time: 2.65s\nTop Divergences & Rule Checks:\n• ETH: Spread 3.96 bps (Bitget 1364.4 -> Hyperliquid 1364.94) | Funding APR Gap 17.85% (Gate.io -6.9% vs Hyperliquid 10.95%) | Intervals: 1h/8h\n• SOL: Spread 6.75 bps (OKX 59.27 -> Gate.io 59.31) | Funding APR Gap 19.22% (OKX -19.66% vs Hyperliquid -0.44%) | Intervals: 1h/8h\n• DOGE: Spread 2.22 bps (OKX 0.04505 -> Gate.io 0.04506) | Funding APR Gap 8.43% (Hyperliquid -7.01% vs Bitget 1.42%) | Intervals: 1h/8h\n• SUI: Spread 3.88 bps (Hyperliquid 0.56648 -> Gate.io 0.5667) | Funding APR Gap 12.72% (Hyperliquid -10.38% vs Gate.io 2.34%) | Intervals: 1h/8h"
+}

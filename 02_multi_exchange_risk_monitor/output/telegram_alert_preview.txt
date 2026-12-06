@@ -1,0 +1,8 @@
+[RISK & SPREAD MONITOR] 2026-12-06 02:45:11 UTC
+Mode: Read-Only Public APIs (0 Keys / Non-Custodial)
+Venues Online: 4/4 | Scan Time: 2.65s
+Top Divergences & Rule Checks:
+• ETH: Spread 3.96 bps (Bitget 1364.4 -> Hyperliquid 1364.94) | Funding APR Gap 17.85% (Gate.io -6.9% vs Hyperliquid 10.95%) | Intervals: 1h/8h
+• SOL: Spread 6.75 bps (OKX 59.27 -> Gate.io 59.31) | Funding APR Gap 19.22% (OKX -19.66% vs Hyperliquid -0.44%) | Intervals: 1h/8h
+• DOGE: Spread 2.22 bps (OKX 0.04505 -> Gate.io 0.04506) | Funding APR Gap 8.43% (Hyperliquid -7.01% vs Bitget 1.42%) | Intervals: 1h/8h
+• SUI: Spread 3.88 bps (Hyperliquid 0.56648 -> Gate.io 0.5667) | Funding APR Gap 12.72% (Hyperliquid -10.38% vs Gate.io 2.34%) | Intervals: 1h/8h
